@@ -40,30 +40,34 @@ Many starter kits hand you one large repository and leave you to delete what you
 - unit, integration and component tests at 100% line, branch, function and statement coverage;
 - Playwright suites in a real browser, including automated WCAG 2.2 AA accessibility scans;
 - translation checks across nine languages: no missing key, no untranslated message, no code sample that drifts from the code;
-- a preview deployment on Cloudflare before anything merges.
+- an upload of the Worker to Cloudflare as a preview before anything merges.
 
-When a dependency is wrong, the fix goes upstream: for example [fumadocs#3826](https://github.com/fuma-nama/fumadocs/pull/3826), [#3856](https://github.com/fuma-nama/fumadocs/pull/3856) and [#3857](https://github.com/fuma-nama/fumadocs/pull/3857), all merged.
+When a dependency is wrong, the fix goes upstream. Merged so far:
+- Fumadocs [#3826](https://github.com/fuma-nama/fumadocs/pull/3826), [#3856](https://github.com/fuma-nama/fumadocs/pull/3856), [#3857](https://github.com/fuma-nama/fumadocs/pull/3857), [#3996](https://github.com/fuma-nama/fumadocs/pull/3996), [#4092](https://github.com/fuma-nama/fumadocs/pull/4092) and [#4104](https://github.com/fuma-nama/fumadocs/pull/4104);
+- Video.js [#9765](https://github.com/videojs/video.js/pull/9765);
+- Takumi [#2560](https://github.com/kane50613/takumi/pull/2560);
+- Better Auth [#13136](https://github.com/better-auth/better-auth/pull/13136), landed by its maintainer from our patch.
 
 ## Choose your stack
 
-|              | First stack, tested on every change                                      | On the roadmap                                                         |
-| ------------ | ------------------------------------------------------------------------ | ---------------------------------------------------------------------- |
-| Framework    | TanStack Start                                                           | Next.js, React Router                                                  |
-| Architecture | Monolith                                                                 | Separate front end and API, microservices (Hono, Elysia)               |
-| Deployment   | Cloudflare Workers                                                       | Vercel, self-hosted                                                    |
-| Database     | SQLite on Cloudflare D1                                                  | Turso, SQLite file, PostgreSQL on Neon, Supabase or your own server    |
-| ORM          | Drizzle                                                                  | Prisma                                                                 |
-| Auth         | Better Auth with email, GitHub and Google sign-in, roles, two-factor, impersonation and revocable sessions, or no auth | |
-| Email        | Resend with React Email templates                                        | Plunk                                                                  |
-| Billing      | Polar                                                                    | Stripe, Lemon Squeezy                                                  |
-| Content      | MDX documentation site and blog                                          |                                                                        |
-| Tenancy      | Single tenant                                                            | Multi-tenant                                                           |
+|              | Generated today                                                          | On the roadmap                                                          |
+| ------------ | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| Framework    | TanStack Start on React                                                  | Next.js, React Router                                                   |
+| Architecture | Monolith, or a separate front end with a Hono API                       | Microservices                                                           |
+| Deployment   | Cloudflare Workers, or your own server                                   | Vercel                                                                  |
+| Database     | SQLite on Cloudflare D1, or a SQLite file                                | Turso, PostgreSQL on Neon, Supabase or your own server, MongoDB          |
+| ORM          | Drizzle or Prisma                                                        |                                                                         |
+| Auth         | Better Auth with email, GitHub and Google sign-in, roles, two-factor, impersonation and revocable sessions, or no auth |   |
+| Email        | Resend with React Email templates, or Plunk                              |                                                                         |
+| Billing      | Polar or Stripe, or no billing                                           | Lemon Squeezy                                                           |
+| Content      | MDX documentation site and blog                                          |                                                                         |
+| Tenancy      | Single tenant                                                            | Multi-tenant                                                            |
 
 ## Status
 
-SaaSy Land is in beta.
-- **Available today:** `npx saasyland@beta activate` activates a licence.
-- **In testing:** the templates for the first stack. On every change, the generated projects are installed, then pass their own checks and tests, build, boot, and run their Playwright suites in Chromium and WebKit.
-- **Coming:** project generation (`init`) for customers ships in an upcoming release.
+SaaSy Land is in beta on npm's `beta` tag.
+- **Generate a project:** `npx saasyland@beta init my-app` writes only the stack you choose.
+- **Activate a licence:** `npx saasyland@beta activate`.
+- **Tested on every change:** each stack the CLI generates is installed, then passes its own checks and tests, builds, boots, and runs its Playwright suites in Chromium and WebKit.
 
 <sub>Follow along on [Instagram](https://www.instagram.com/saasyland/). Built by [Piotr Borowiecki](https://pjborowiecki.com). Questions: [hello@saasyland.com](mailto:hello@saasyland.com). Security reports: follow the `SECURITY.md` of the repository concerned.</sub>
