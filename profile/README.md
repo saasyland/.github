@@ -32,21 +32,9 @@ Many starter kits hand you one large repository and leave you to delete what you
 - nine languages;
 - documentation of the conventions it follows.
 
-## Proof you can read before you buy
+## Read the code before you buy
 
-[saasyland.com](https://saasyland.com) runs on the stack the CLI generates. Its complete source is public under the MIT licence in [saasyland/saasyland.com](https://github.com/saasyland/saasyland.com). Every pull request there has to pass:
-
-- formatting, linting and strict type checks (`strict`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, no `any`);
-- unit, integration and component tests at 100% line, branch, function and statement coverage;
-- Playwright suites in a real browser, including automated WCAG 2.2 AA accessibility scans;
-- translation checks across nine languages: no missing key, no untranslated message, no code sample that drifts from the code;
-- an upload of the Worker to Cloudflare as a preview before anything merges.
-
-When a dependency is wrong, the fix goes upstream. Merged so far:
-- Fumadocs [#3826](https://github.com/fuma-nama/fumadocs/pull/3826), [#3856](https://github.com/fuma-nama/fumadocs/pull/3856), [#3857](https://github.com/fuma-nama/fumadocs/pull/3857), [#3996](https://github.com/fuma-nama/fumadocs/pull/3996), [#4092](https://github.com/fuma-nama/fumadocs/pull/4092) and [#4104](https://github.com/fuma-nama/fumadocs/pull/4104);
-- Video.js [#9765](https://github.com/videojs/video.js/pull/9765);
-- Takumi [#2560](https://github.com/kane50613/takumi/pull/2560);
-- Better Auth [#13136](https://github.com/better-auth/better-auth/pull/13136), landed by its maintainer from our patch.
+[saasyland.com](https://saasyland.com) runs on the stack the CLI generates, and its complete source is public under the MIT licence in [saasyland/saasyland.com](https://github.com/saasyland/saasyland.com). Before you pay, you can see exactly how sign-in, billing, licences, the admin console, the docs and the tests are built, and run it yourself. A project you generate follows the same patterns.
 
 ## Choose your stack
 
