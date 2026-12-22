@@ -27,11 +27,11 @@
 ---
 
 Many starter kits hand you one large repository and leave you to delete what you do not need. SaaSy Land works the other way round. The `saasyland` CLI asks about your stack and writes only the code for your answers, so a project without billing contains no billing code. Every generated project carries its own quality gates:
-- strict TypeScript;
-- tests held at 100% coverage in CI;
-- browser tests in Chromium and WebKit, with accessibility scans;
-- nine languages;
-- documentation of the conventions it follows.
+- Strict TypeScript
+- Tests held at 100% coverage in CI
+- Browser tests in Chromium and WebKit, with accessibility scans
+- Nine languages
+- Documentation of the conventions it follows
 
 ## Read the code before you buy
 
