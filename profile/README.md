@@ -13,6 +13,7 @@
   <a href="https://saasyland.com">Website</a> ·
   <a href="https://saasyland.com/docs">Docs</a> ·
   <a href="https://saasyland.com/#pricing">Pricing</a> ·
+  <a href="https://github.com/orgs/saasyland/projects/1">Roadmap</a> ·
   <a href="https://github.com/saasyland/saasyland.com">Open-source reference app</a> ·
   <a href="https://www.npmjs.com/package/saasyland">npm</a>
 </p>
@@ -40,16 +41,19 @@ Many starter kits hand you one large repository and leave you to delete what you
 
 |              | Generated today                                                          | On the roadmap                                                          |
 | ------------ | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
-| Framework    | TanStack Start on React                                                  | Next.js, React Router                                                   |
-| Architecture | Monolith, or a separate front end with a Hono API                       | Microservices                                                           |
+| UI library   | React                                                                    | Vue, Svelte, Solid, Angular                                             |
+| Framework    | TanStack Start                                                           | Next.js, React Router, Nuxt, SvelteKit, SolidStart, Analog, Angular SSR |
+| Architecture | Monolith, or a separate front end with a Hono API                        | Microservices, an Elysia API                                            |
+| Runtime      | Node                                                                     | Bun, Deno                                                               |
 | Deployment   | Cloudflare Workers, or your own server                                   | Vercel                                                                  |
-| Database     | SQLite on Cloudflare D1, or a SQLite file                                | Turso, PostgreSQL on Neon, Supabase or your own server, MongoDB          |
-| ORM          | Drizzle or Prisma                                                        |                                                                         |
+| Database     | SQLite on Cloudflare D1, or a SQLite file                                | SQLite on Turso, PostgreSQL on Neon, Supabase or your own server, MongoDB |
+| ORM          | Drizzle, or Prisma on Cloudflare                                         | Prisma on your own server                                               |
 | Auth         | Better Auth with email, GitHub and Google sign-in, roles, two-factor, impersonation and revocable sessions, or no auth |   |
-| Email        | Resend with React Email templates, or Plunk                              |                                                                         |
-| Billing      | Polar or Stripe, or no billing                                           | Lemon Squeezy                                                           |
-| Content      | MDX documentation site and blog                                          |                                                                         |
+| Email        | Resend with React Email templates, or Plunk                              | No email service                                                        |
+| Billing      | Polar or Stripe, or no billing                                           | PayPal                                                                  |
+| Content      | MDX documentation site and blog                                          | No content site                                                         |
 | Tenancy      | Single tenant                                                            | Multi-tenant                                                            |
+| Features     | Realtime updates                                                         | A store with sample products, a subscription course, a visual page builder, a visual post editor |
 
 ## Status
 
@@ -57,5 +61,6 @@ SaaSy Land is in beta on npm's `beta` tag.
 - **Generate a project:** `npx saasyland@beta init my-app` writes only the stack you choose.
 - **Activate a licence:** `npx saasyland@beta activate`.
 - **Tested on every change:** each stack the CLI generates is installed, then passes its own checks and tests, builds, boots, and runs its Playwright suites in Chromium and WebKit.
+- **Planned in the open:** the work on saasyland.com is on its [public roadmap board](https://github.com/orgs/saasyland/projects/1), as epics, stories, tasks and bugs in two-week sprints.
 
 <sub>Follow along on [Instagram](https://www.instagram.com/saasyland/). Built by [Piotr Borowiecki](https://pjborowiecki.com). Questions: [hello@saasyland.com](mailto:hello@saasyland.com). Security reports: follow the `SECURITY.md` of the repository concerned.</sub>
